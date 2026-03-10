@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0f;
+  --surface: #111118;
+  --surface2: #16161f;
+  --border-color: #1e1e2e;
+  --accent: #7c6af7;
+  --accent2: #f97c6a;
+  --accent3: #6af7c8;
+  --text: #e8e8f0;
+  --muted: #6b6b80;
+  --success: #4ade80;
+  --warning: #fbbf24;
+}
+
+.light {
+  --bg: #f5f5fa;
+  --surface: #ffffff;
+  --surface2: #f0f0f8;
+  --border-color: #e2e2ee;
+  --text: #1a1a2e;
+  --muted: #8888a0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  transition: background 0.3s, color 0.3s;
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted); }
